@@ -1,0 +1,8 @@
+facteur,valeur,jeu,temps_serveur_median_ms,latence_client_mediane_ms
+U,100,u100,21.2,33.3
+U,1000,base,21.55,34.2
+U,10000,u10000,20.1,32.2
+P,10,p10,20.7,33.9
+P,20,u100,21.2,33.3
+P,100,p100,21.2,35.3
+P,1000,p1000,21.2,34.0
